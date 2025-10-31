@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Engineer Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="logo">
+        <img src="image/Advantech_logo_std.png" alt="Advantech Logo">
+    </div>
+    <div id="quiz">
+        <h1>AIエンジニア技術要件評価</h1>
+        <p id="quiz-description">この迅速な6つの質問からなる評価を受けて、AIエンジニアリングのニーズを評価し、パーソナライズされた洞察を得て、Advantechからの無料コンサルティング、製品評価、または貴重なeBookなどの独占的な報酬を解除してください！</p>
+        <div id="question-container">
+            <p id="question"></p>
+            <div id="options"></div>
+        </div>
+        <button id="next">次の質問</button>
+    </div>
+    <div id="form-page" style="display:none;">
+        <h2>Advantechのパーソナライズされた推奨を受けるために情報を入力してください。</h2>
+        <form id="personal-form">
+            <label for="name">名前:</label>
+            <input type="text" id="name" required>
+            <label for="company">会社名:</label>
+            <input type="text" id="company" required>
+            <label for="email">勤務先メール:</label>
+            <input type="email" id="email" required>
+            <label for="job">職種:</label>
+            <input type="text" id="job" required>
+            <label for="phone">電話番号（任意）:</label>
+            <input type="tel" id="phone">
+            <button type="submit">送信</button>
+        </form>
+    </div>
+    <div id="result" style="display:none;">
+        <h2>あなたの選択に基づくAdvantechの推奨</h2>
+        <p id="result-text"></p>
+        <p id="extra-text"></p>
+        <a id="action-link" style="display:none;"></a>
+        <a id="download" href="https://www.dropbox.com/scl/fi/krvs34707uqt98fs98mk1/AIR-series_NVIDIA-Jeston-AI-Solutions-sales-kit_0820-1.pptx?rlkey=kb7gv73dfxfjefaupzydx738v&st=ddlato29&dl=1" style="display:none;">今すぐダウンロード</a>
+    </div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

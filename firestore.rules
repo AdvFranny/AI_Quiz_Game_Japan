@@ -1,0 +1,18 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 允許任何人提交測驗結果到 submissions collection
+    match /submissions/{document} {
+      allow create: if true;  // 允許任何人創建新文件
+      allow read: if false;   // 不允許讀取（保護隱私）
+      allow update: if false; // 不允許更新
+      allow delete: if false; // 不允許刪除
+    }
+    
+    // 其他所有路徑都拒絕訪問
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
